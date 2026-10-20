@@ -1,0 +1,4 @@
+- use strict types
+- use procedural coding style: structs and functions
+- for c structs use best analogue in given language
+- dont use any comments
